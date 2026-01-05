@@ -1,0 +1,22 @@
+# Core RAG-Anything dependencies
+lightrag-hku
+huggingface_hub
+tqdm
+
+# Custom Parser dependencies
+pypdf
+pdfplumber
+rapidocr-onnxruntime
+Pillow
+PyMuPDF
+
+# Ollama integration
+requests
+
+# Utilities
+python-dotenv
+
+# Note: RAG-Anything optional dependencies are not needed since we're using custom parser
+# The following are NOT required:
+# - mineru (we're not using MinerU)
+# - docling (we're not using Docling)
